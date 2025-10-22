@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+button { cursor: pointer; }
+
+.botao-personalizado {
+  background-color: #3498db;  /* cor inicial do botão */
+  color: white;               /* cor do texto */
+  border: none;               /* sem borda */
+  padding: 8px 16px;          /* tamanho do botão */
+  border-radius: 6px;         /* cantos arredondados */
+  cursor: pointer;            /* mãozinha */
+  transition: all 0.3s ease;  /* animação suave */
+}
+
+.botao-personalizado:hover {
+  background-color: #2ecc71;  /* cor quando o mouse passa por cima */
+  transform: scale(1.05);     /* leve aumento de tamanho */
+}
